@@ -1,0 +1,9 @@
+/storage/config.php
+/storage/*.log
+/backups/
+/dist/
+/*.zip
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
