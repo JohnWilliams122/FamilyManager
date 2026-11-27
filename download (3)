@@ -1,9 +1,0 @@
-RewriteEngine On
-RewriteBase /fm/
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule ^ index.php [QSA,L]
-Options -Indexes
-<FilesMatch "^(\.env|config\.php|schema\.sql)$">
-  Require all denied
-</FilesMatch>
