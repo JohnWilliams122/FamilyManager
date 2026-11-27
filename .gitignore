@@ -1,0 +1,4 @@
+/storage/config.php
+/storage/*.log
+/dist/
+/backups/
